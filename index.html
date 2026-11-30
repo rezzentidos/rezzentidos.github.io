@@ -32,16 +32,23 @@
     </section>
     <section class="section" id="sensibilidades"><div class="section-head"><div><p class="eyebrow">ENCUENTRA TU PUNTO</p><h2>Prepara tu <span>partida.</span></h2></div><p>Explora consejos pensados para tu equipo y tu manera de jugar.</p></div>
       <div class="cards">
-        <a class="feature-card" href="#sensibilidades"><span class="card-index">01 / AIM</span><span class="card-icon">⌁</span><h3>Sensibilidades</h3><p>Encuentra una base para ajustar tu mira y practicar con confianza.</p><span class="card-link">Explorar guías <b>↗</b></span></a>
-        <a class="feature-card" id="hud" href="#hud"><span class="card-index">02 / CONTROL</span><span class="card-icon">▦</span><h3>HUD</h3><p>Ideas de distribución para que tus controles se sientan naturales.</p><span class="card-link">Ver configuraciones <b>↗</b></span></a>
-        <a class="feature-card" id="ajustes" href="#ajustes"><span class="card-index">03 / DEVICE</span><span class="card-icon">◈</span><h3>DPI y gráficos</h3><p>Conoce los ajustes disponibles para adaptar el juego a tu dispositivo.</p><span class="card-link">Ver recomendaciones <b>↗</b></span></a>
-        <a class="feature-card" id="codigos" href="#codigos"><span class="card-index">04 / REWARDS</span><span class="card-icon">⌗</span><h3>Códigos</h3><p>Consulta novedades y aprende cómo canjear códigos oficiales.</p><span class="card-link">Consultar códigos <b>↗</b></span></a>
+        <a class="feature-card" href="#sensibilidades" data-guide="sensibilidades"><span class="card-index">01 / AIM</span><span class="card-icon">⌁</span><h3>Sensibilidades</h3><p>Encuentra una base para ajustar tu mira y practicar con confianza.</p><span class="card-link">Explorar guías <b>↗</b></span></a>
+        <a class="feature-card" id="hud" href="#hud" data-guide="hud"><span class="card-index">02 / CONTROL</span><span class="card-icon">▦</span><h3>HUD</h3><p>Ideas de distribución para que tus controles se sientan naturales.</p><span class="card-link">Ver configuraciones <b>↗</b></span></a>
+        <a class="feature-card" id="ajustes" href="#ajustes" data-guide="ajustes"><span class="card-index">03 / DEVICE</span><span class="card-icon">◈</span><h3>DPI y gráficos</h3><p>Conoce los ajustes disponibles para adaptar el juego a tu dispositivo.</p><span class="card-link">Ver recomendaciones <b>↗</b></span></a>
+        <a class="feature-card" id="codigos" href="#codigos" data-guide="codigos"><span class="card-index">04 / REWARDS</span><span class="card-icon">⌗</span><h3>Códigos</h3><p>Consulta novedades y aprende cómo canjear códigos oficiales.</p><span class="card-link">Consultar códigos <b>↗</b></span></a>
       </div>
     </section>
-    <section class="news-band" id="noticias"><div><p class="eyebrow">LO QUE PASA EN EL JUEGO</p><h2>Novedades, guías y <span>comunidad.</span></h2></div><a href="#comunidad" class="button outline">Ver novedades <b>↗</b></a></section>
-    <section class="community" id="comunidad"><div class="community-icon">✦</div><div><p class="eyebrow">LA PARTIDA SE JUEGA EN EQUIPO</p><h2>Comparte. Aprende. <span>Sube de nivel.</span></h2><p>REZZENTIDOS está creciendo. Muy pronto podrás compartir tus ajustes y descubrir los de otros jugadores.</p></div><a class="button primary" href="mailto:hola@rezzentidos.com?subject=Comunidad%20REZZENTIDOS">Quiero unirme <b>→</b></a></section>
+    <section class="news-band" id="noticias"><div><p class="eyebrow">LO QUE PASA EN EL JUEGO</p><h2>Novedades, guías y <span>comunidad.</span></h2></div><a href="#noticias" class="button outline" data-guide="noticias">Ver novedades <b>↗</b></a></section>
+    <section class="community" id="comunidad"><div class="community-icon">✦</div><div><p class="eyebrow">LA PARTIDA SE JUEGA EN EQUIPO</p><h2>Comparte. Aprende. <span>Sube de nivel.</span></h2><p>REZZENTIDOS está creciendo. Muy pronto podrás compartir tus ajustes y descubrir los de otros jugadores.</p></div><a class="button primary" href="https://whatsapp.com/channel/0029Vb8dUkn1yT2BnUDkNK3C" target="_blank" rel="noopener noreferrer">Quiero unirme <b>→</b></a></section>
   </main>
   <footer><a class="brand" href="#inicio">REZZENTIDOS<span class="brand-dot">.</span></a><span>Una comunidad creada para jugar a tu manera.</span><span>© 2026 REZZENTIDOS</span></footer>
-  <script src="script.js"></script>
+  <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
+    <div class="guide-dialog-head"><p class="eyebrow" id="guide-kicker">REZZENTIDOS / GUÍA</p><button class="guide-close" type="button" aria-label="Cerrar ventana">×</button></div>
+    <h2 id="guide-title"></h2><p class="guide-intro" id="guide-intro"></p><ul id="guide-points"></ul><a id="guide-action" class="button primary" hidden target="_blank" rel="noopener noreferrer">Abrir comunidad <b>↗</b></a>
+  </dialog>  <script src="script.js"></script>
 </body>
 </html>
+
+
+
+
