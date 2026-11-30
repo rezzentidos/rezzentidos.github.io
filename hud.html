@@ -1,4 +1,62 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0812"><title>HUD | REZZENTIDOS</title><link rel="stylesheet" href="styles.css"></head>
-<body><header class="topbar"><a class="brand" href="index.html"><span class="cat-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M12 26 10 8l16 10a26 26 0 0 1 12 0L54 8l-2 18c4 5 6 10 6 16 0 12-11 18-26 18S6 54 6 42c0-6 2-11 6-16Z"/><path class="eyes" d="M20 37h8m8 0h8"/></svg></span><span>REZZENTIDOS<span class="brand-dot">.</span></span></a><a class="nav-cta" href="index.html">← Volver a la portada</a></header>
-<main class="topic-page"><p class="eyebrow">02 / CONTROL · GUÍA FREE FIRE</p><h1>HUD</h1><p class="topic-lead">Organiza tus controles para moverte y apuntar sin tapar la pantalla.</p><section class="topic-card"><h2>Una distribución cómoda</h2><ul><li>Coloca los botones principales al alcance de tus pulgares.</li><li>Ajusta tamaño y transparencia para que puedas ver bien el combate.</li><li>Deja espacio entre acciones que sueles tocar por separado.</li><li>Prueba la distribución en entrenamiento y cambia una cosa por vez.</li></ul></section><p class="topic-note">La mejor distribución depende de cuántos dedos uses y del tamaño de tu pantalla. Practica con calma hasta que los controles se sientan naturales.</p><a class="button primary" href="index.html#hud-guia">Volver a REZZENTIDOS <b>↗</b></a></main><footer><a class="brand" href="index.html">REZZENTIDOS<span class="brand-dot">.</span></a><span>Una comunidad creada para jugar a tu manera.</span><span>© 2026 REZZENTIDOS</span></footer></body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0812">
+  <title>HUD | REZZENTIDOS</title>
+  <link rel="stylesheet" href="styles.css?v=hud-fingers-1">
+  <style>
+    .finger-options{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+    .finger-option{border:1px solid #563d69;border-radius:5px;padding:12px 20px;background:#100c17;color:#f5f1fa;font:inherit;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s,box-shadow .18s}
+    .finger-option:hover,.finger-option[aria-pressed="true"]{background:#321849;border-color:#c084fc;box-shadow:0 0 14px #a855f733}
+    .finger-option:focus-visible{outline:2px solid #c084fc;outline-offset:3px}
+    .hud-recommendation{margin-top:20px}
+    .hud-recommendation h2{margin:10px 0;color:#e9d5ff}
+    .hud-recommendation li{margin:8px 0}
+    .hud-tip{margin-top:15px;padding:10px 12px;border-left:2px solid #a855f7;background:#100c17;color:#c9bbd3}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="cat-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M12 26 10 8l16 10a26 26 0 0 1 12 0L54 8l-2 18c4 5 6 10 6 16 0 12-11 18-26 18S6 54 6 42c0-6 2-11 6-16Z"/><path class="eyes" d="M20 37h8m8 0h8"/></svg></span><span>REZZENTIDOS<span class="brand-dot">.</span></span></a>
+    <a class="nav-cta" href="index.html">← Volver a la portada</a>
+  </header>
+  <main class="topic-page">
+    <p class="eyebrow">02 / CONTROL · GUÍA FREE FIRE</p>
+    <h1>HUD</h1>
+    <p class="topic-lead">Elige con cuántos dedos juegas para ver una distribución recomendada.</p>
+    <section class="topic-card" aria-label="Recomendaciones de HUD por cantidad de dedos">
+      <h2>¿Con cuántos dedos juegas?</h2>
+      <div class="finger-options" role="group" aria-label="Elige cuántos dedos usas">
+        <button type="button" class="finger-option" data-fingers="2" aria-pressed="false">2 dedos</button>
+        <button type="button" class="finger-option" data-fingers="3" aria-pressed="false">3 dedos</button>
+        <button type="button" class="finger-option" data-fingers="4" aria-pressed="false">4 dedos</button>
+      </div>
+      <div class="hud-recommendation" aria-live="polite"><p>Selecciona una opción para ver la recomendación.</p></div>
+    </section>
+    <p class="topic-note">Ajusta el tamaño de los botones a tu pantalla y prueba la distribución en entrenamiento antes de cambiarla durante una partida.</p>
+    <a class="button primary" href="index.html#sensibilidades">Volver a REZZENTIDOS <b>↗</b></a>
+  </main>
+  <footer><a class="brand" href="index.html">REZZENTIDOS<span class="brand-dot">.</span></a><span>Una comunidad creada para jugar a tu manera.</span><span>© 2026 REZZENTIDOS</span></footer>
+  <script>
+    const hudGuides={
+      2:{title:"HUD para 2 dedos",intro:"Una opción sencilla para jugar con los pulgares.",items:["Deja el botón de disparo grande en el lado derecho, donde te resulte cómodo tocarlo.","Mantén el joystick abajo a la izquierda y salto y agacharse cerca del pulgar derecho.","Evita amontonar botones en el centro para no tapar la vista."],tip:"Recomendado si estás empezando o prefieres controles simples."},
+      3:{title:"HUD para 3 dedos",intro:"Usa un índice para disparar y los pulgares para moverte y apuntar.",items:["Coloca el disparo en la parte superior izquierda para tocarlo con el índice izquierdo.","Usa el pulgar izquierdo para el joystick y el derecho para apuntar, saltar o agacharte.","Deja espacio entre disparo y mira para evitar toques accidentales."],tip:"Puede ayudar a disparar mientras sigues moviendo la cámara."},
+      4:{title:"HUD para 4 dedos",intro:"Una distribución tipo garra: los índices manejan acciones superiores y los pulgares el movimiento.",items:["Pon disparo y mira en la parte superior, uno bajo cada índice.","Deja el joystick abajo a la izquierda y salto, agacharse y cambiar de arma al alcance del pulgar derecho.","Separa los controles superiores para no presionar dos acciones por error."],tip:"Da acceso a más acciones a la vez, pero requiere práctica."}
+    };
+    document.querySelectorAll(".finger-option").forEach(button=>button.addEventListener("click",()=>{
+      const guide=hudGuides[button.dataset.fingers];
+      document.querySelectorAll(".finger-option").forEach(option=>option.setAttribute("aria-pressed",String(option===button)));
+      const output=document.querySelector(".hud-recommendation");
+      output.replaceChildren();
+      const title=document.createElement("h2"); title.textContent=guide.title;
+      const intro=document.createElement("p"); intro.textContent=guide.intro;
+      const list=document.createElement("ul");
+      guide.items.forEach(text=>{const item=document.createElement("li");item.textContent=text;list.append(item);});
+      const tip=document.createElement("p");tip.className="hud-tip";tip.textContent=guide.tip;
+      output.append(title,intro,list,tip);
+    }));
+  </script>
+</body>
+</html>
