@@ -11,3 +11,15 @@ if (toggle && nav) {
     toggle.setAttribute('aria-expanded', 'false');
   }));
 }
+
+document.querySelectorAll('[data-dialog]').forEach(trigger => {
+  const dialog = document.getElementById(trigger.dataset.dialog);
+  if (!dialog) return;
+  trigger.addEventListener('click', () => dialog.showModal());
+  dialog.querySelectorAll('[data-close-dialog]').forEach(button => {
+    button.addEventListener('click', () => dialog.close());
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+});
